@@ -2,6 +2,8 @@
 
 Educational exclusive CDF loot picker with rejection-sampled uint32 reduction. Pure TypeScript; entropy is an argument.
 
+A table total of `1` accepts every uint32, including `4294967295`. A total of `3` rejects that last value and keeps `4294967294` as roll `2`. [LAST-UINT32.md](LAST-UINT32.md).
+
 | Doc | Role |
 | --- | --- |
 | [EDUCATION.md](EDUCATION.md) | Beginner → masterclass |
